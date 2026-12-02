@@ -193,6 +193,12 @@ body.print-mode{background:white}
 .page::after{display:none}
 }
 @media(max-width:759px){.reader{width:100%;min-width:0;padding:8px;gap:7px;overflow:hidden}.toolbar{max-width:100%;gap:6px;font-size:12px}.toolbar button{padding:7px 9px}.toolbar input{width:70px}.counter{min-width:72px}.viewport.is-closed{transform:none}.hint{max-width:100%;font-size:11px}}
+@media (max-width:759px) {
+  .toolbar{position:relative;z-index:1}
+  .toolbar button{min-height:44px;touch-action:manipulation}
+  .viewport{isolation:isolate;filter:none}
+  .viewport .book{min-width:0!important;touch-action:manipulation}
+}
 @media(prefers-reduced-motion:reduce){.viewport{transition:none}}
 
 /* Page-specific refinements: no text is truncated or moved between pages. */
